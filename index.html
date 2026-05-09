@@ -1,0 +1,34 @@
+<br><br>
+  
+  <div style="background:rgba(255,255,255,0.8); width:300px; margin:20px auto; padding:20px; border-radius:10px; box-shadow:0 0 10px gray;">
+    <h3 id="formHeading" style="color:darkblue;">Contact Me</h3>
+    <form action="https://formsubmit.co/shahzad67585@gmail.com" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required style="width:90%; padding:8px; margin:5px; border:1px solid gray; border-radius:5px;"><br>
+      <input type="email" name="email" placeholder="Your Email" required style="width:90%; padding:8px; margin:5px; border:1px solid gray; border-radius:5px;"><br>
+      <textarea name="message" placeholder="Your Message" required style="width:90%; padding:8px; margin:5px; border:1px solid gray; border-radius:5px; height:60px;"></textarea><br>
+      <button type="submit" style="background:darkblue; color:white; padding:10px; border:none; border-radius:5px; width:95%; cursor:pointer;">Send Message</button>
+    </form>
+  </div>
+
+<script>
+function toggleDark() {
+  var body = document.getElementById('mainBody');
+  var btn = document.querySelector('button');
+  if (body.style.background.includes('lightblue')) {
+    body.style.background = '#1a1a1a';
+    body.style.color = 'white';
+    document.getElementById('mainHeading').style.color = '#4da6ff';
+    document.getElementById('formHeading').style.color = '#4da6ff';
+    btn.innerHTML = '☀️ Light Mode';
+  } else {
+    body.style.background = 'linear-gradient(to bottom, lightblue, white)';
+    body.style.color = 'black';
+    document.getElementById('mainHeading').style.color = 'darkblue';
+    document.getElementById('formHeading').style.color = 'darkblue';
+    btn.innerHTML = '🌙 Dark Mode';
+  }
+}
+</script>
+
+</body>
+</html>
